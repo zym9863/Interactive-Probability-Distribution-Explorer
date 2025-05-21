@@ -34,7 +34,7 @@ interface Parameter {
   value: number; // 初始值，但实际值从 currentParameters 获取
 }
 
-const props = defineProps<{
+defineProps<{
   parameters: Parameter[];
   currentParameters: { [key: string]: number };
 }>();

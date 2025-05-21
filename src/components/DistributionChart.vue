@@ -58,7 +58,6 @@ onMounted(() => {
             borderWidth: 1,
             padding: 12,
             cornerRadius: 8,
-            boxShadow: '0 4px 8px rgba(0, 0, 0, 0.1)',
             titleFont: {
               family: 'var(--font-family)',
               size: 14,
@@ -90,8 +89,7 @@ onMounted(() => {
               padding: 10
             },
             grid: {
-              color: 'rgba(0, 0, 0, 0.05)',
-              borderDash: [5, 5]
+              color: 'rgba(0, 0, 0, 0.05)'
             },
             ticks: {
               font: {

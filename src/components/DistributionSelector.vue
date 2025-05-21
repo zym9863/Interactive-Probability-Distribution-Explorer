@@ -19,7 +19,7 @@ interface Distribution {
   name: string;
 }
 
-const props = defineProps<{
+defineProps<{
   distributions: Distribution[];
   selectedDistributionId: string;
 }>();
